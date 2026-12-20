@@ -1,0 +1,1 @@
+{"private":true,"type":"module","dependencies":{"@ui-sdk/react":"0.1.0-beta.13","@ui-sdk/core":"0.1.0-beta.13","react":"19","react-dom":"19","tailwindcss":"4","@tailwindcss/vite":"4","vite":"7"}}

@@ -1,0 +1,17 @@
+:root {
+  /* Цвета фотографии */
+  --shadow: #0F1316;
+  --slate: #1C2124;
+  --metal: #3A434A;
+  --reflection: #6E94A1;
+  --limestone: #7E816E;
+  --sandstone: #766B55;
+  --maple: #451916;
+  --copper: #68362F;
+
+  /* Осветлённые оттенки для читаемости */
+  --text: #F3EEE3;
+  --text-muted: #C4BEAF;
+  --active: #97C7D6;
+  --stop: #EAA79C;
+}
